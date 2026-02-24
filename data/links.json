@@ -1,0 +1,124 @@
+[
+  {
+    "id": "singularity-development-main",
+    "url": "https://www.singularityplanet.com/",
+    "title": "Singularity Development",
+    "description": "Web development studio focused on clean execution and high-impact visuals. Builder of modern, expressive websites.",
+    "tags": ["web-dev", "studio", "portfolio", "services"],
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "singularity-blogs",
+    "url": "https://blogs.singularityplanet.com/",
+    "title": "Singularity Blogs",
+    "description": "Technical blog by Anthony Cavuoti covering development workflows, ideas, and experiments.",
+    "tags": ["blog", "tech", "web-dev"],
+    "createdAt": "2024-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "anthony-cavuoti-main",
+    "url": "https://www.anthonycavuoti.com/",
+    "title": "Anthony Cavuoti",
+    "description": "Personal site showcasing game development and media work focused on emotional impact.",
+    "tags": ["portfolio", "game-dev", "creator"],
+    "createdAt": "2024-01-03T00:00:00.000Z"
+  },
+  {
+    "id": "anthony-game-dev-portfolio",
+    "url": "https://gamedev.anthonycavuoti.com/",
+    "title": "Game Development Portfolio",
+    "description": "Game development portfolio featuring projects, experiments, and interactive work.",
+    "tags": ["portfolio", "game-dev"],
+    "createdAt": "2024-01-04T00:00:00.000Z"
+  },
+  {
+    "id": "ant3ney-linktree",
+    "url": "https://linktr.ee/Ant3ney",
+    "title": "Linktree — Ant3ney",
+    "description": "Quick-access hub linking to Anthony Cavuoti’s primary platforms and portfolios.",
+    "tags": ["link-hub", "social", "directory"],
+    "createdAt": "2024-01-05T00:00:00.000Z"
+  },
+
+  {
+    "id": "singularity-youtube",
+    "url": "https://www.youtube.com/channel/UCJciBmloWgKteMlftWHN0QA",
+    "title": "YouTube — Singularity Development",
+    "description": "Video content for Singularity Development, including showcases and media work.",
+    "tags": ["youtube", "video", "social"],
+    "createdAt": "2024-01-06T00:00:00.000Z"
+  },
+  {
+    "id": "singularity-facebook",
+    "url": "https://www.facebook.com/singularitydevelopment/",
+    "title": "Facebook — Singularity Development",
+    "description": "Official Facebook page for Singularity Development.",
+    "tags": ["facebook", "social"],
+    "createdAt": "2024-01-07T00:00:00.000Z"
+  },
+  {
+    "id": "singularity-instagram",
+    "url": "https://www.instagram.com/singularity_development/",
+    "title": "Instagram — @singularity_development",
+    "description": "Instagram presence for Singularity Development and web design work.",
+    "tags": ["instagram", "social", "web-dev"],
+    "createdAt": "2024-01-08T00:00:00.000Z"
+  },
+  {
+    "id": "anthony-github",
+    "url": "https://github.com/Ant3ney",
+    "title": "GitHub — Ant3ney",
+    "description": "Source code repositories and development projects by Anthony Cavuoti.",
+    "tags": ["github", "code", "portfolio"],
+    "createdAt": "2024-01-09T00:00:00.000Z"
+  },
+  {
+    "id": "anthony-linkedin",
+    "url": "https://www.linkedin.com/in/anthony-cavuoti-developer",
+    "title": "LinkedIn — Anthony Cavuoti",
+    "description": "Professional profile for Anthony Cavuoti, game developer and designer.",
+    "tags": ["linkedin", "career", "portfolio"],
+    "createdAt": "2024-01-10T00:00:00.000Z"
+  },
+  {
+    "id": "anthony-itchio",
+    "url": "https://ant3ney.itch.io/",
+    "title": "itch.io — Anthony Cavuoti",
+    "description": "Playable game projects and prototypes published by Anthony Cavuoti.",
+    "tags": ["games", "itchio", "game-dev"],
+    "createdAt": "2024-01-11T00:00:00.000Z"
+  },
+  {
+    "id": "anthony-stackoverflow",
+    "url": "https://stackoverflow.com/users/13646625/anthony-cavuoti",
+    "title": "Stack Overflow — Anthony Cavuoti",
+    "description": "Developer Q&A profile and technical contributions.",
+    "tags": ["stackoverflow", "dev", "community"],
+    "createdAt": "2024-01-12T00:00:00.000Z"
+  },
+
+  {
+    "id": "client-del-aire-baptist",
+    "url": "https://app.delairebc.org/",
+    "title": "Del Aire Baptist Church",
+    "description": "Client website showcased in Singularity Development’s portfolio.",
+    "tags": ["client-work", "web-dev", "church"],
+    "createdAt": "2024-01-13T00:00:00.000Z"
+  },
+  {
+    "id": "client-centinela-bible",
+    "url": "https://www.centinelabible.org/",
+    "title": "Centinela Bible Church",
+    "description": "Client website featured in Singularity Development’s portfolio.",
+    "tags": ["client-work", "web-dev", "church"],
+    "createdAt": "2024-01-14T00:00:00.000Z"
+  },
+  {
+    "id": "client-brug-method",
+    "url": "https://clientthebrugmethod.netlify.app/",
+    "title": "The BRUG Method",
+    "description": "Client site built and showcased by Singularity Development.",
+    "tags": ["client-work", "web-dev", "fitness"],
+    "createdAt": "2024-01-15T00:00:00.000Z"
+  }
+]
