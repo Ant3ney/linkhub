@@ -9,7 +9,7 @@ export default function Home() {
       {/* Header */}
       <header className="mb-10 flex flex-col gap-3">
         <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-          Anthony's <span className="text-accent">Link</span> Hub
+          Anthony&apos;s <span className="text-accent">Link</span> Hub
         </h1>
         <p className="max-w-xl text-base leading-relaxed text-foreground-muted">
           A curated collection of bookmarks, tools, and resources. Browse, search, and filter to find exactly what you need.

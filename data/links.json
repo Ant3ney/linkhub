@@ -120,5 +120,29 @@
     "description": "Client site built and showcased by Singularity Development.",
     "tags": ["client-work", "web-dev", "fitness"],
     "createdAt": "2024-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "transcript-maker",
+    "url": "https://long-video-transcriber-4e4m.vercel.app/",
+    "title": "Transcript Maker",
+    "description": "Local-first video and audio transcription app for uploading long media files, splitting them, transcribing with Whisper, and exporting results.",
+    "tags": ["ai", "transcription", "video", "audio", "tool"],
+    "createdAt": "2024-01-16T00:00:00.000Z"
+  },
+  {
+    "id": "social-studio-ai",
+    "url": "https://banner-creator.vercel.app/",
+    "title": "Social Studio AI",
+    "description": "Creative workspace for generating campaign banners, copy, images, reusable avatars, and motion content for social media.",
+    "tags": ["ai", "design", "marketing", "social", "tool"],
+    "createdAt": "2024-01-17T00:00:00.000Z"
+  },
+  {
+    "id": "a-new-college",
+    "url": "https://a-new-college-frontend.vercel.app/",
+    "title": "A New College",
+    "description": "Community Campus concept site for an adult coworking and social campus built around daily presence, clubs, talks, affordable food, and real-world friendship.",
+    "tags": ["community", "concept", "coworking", "social", "web-dev"],
+    "createdAt": "2024-01-18T00:00:00.000Z"
   }
 ]
